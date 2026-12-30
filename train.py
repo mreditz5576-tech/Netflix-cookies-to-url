@@ -56,11 +56,11 @@ BOT_TOKEN = (
     os.environ.get("NETFLIX_CHECKER_BOT_TOKEN")
     or os.environ.get("BOT_TOKEN")
     or os.environ.get("TELEGRAM_BOT_TOKEN")
-    or "8989584440:AAHo2QSY5iz2Q5wFnRh_Gs-5XPhI8JNzHcc"
+    or "8989584440:AAGkswOSubNVZB1Ft0WELX4lzatl7wcQrpI"
 )
 ADMIN_IDS = [
     int(x)
-    for x in os.environ.get("ADMIN_IDS", "7734153365,8650663283,8406082965").split(",")
+    for x in os.environ.get("ADMIN_IDS", "7734153365,6199425817").split(",")
     if x.strip().isdigit()
 ]
 MAX_THREADS = int(os.environ.get("MAX_THREADS", "15"))
